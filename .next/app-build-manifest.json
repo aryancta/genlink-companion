@@ -1,0 +1,169 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/app/_not-found/page-799a331fd468962a.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/css/cc9e25de62a9d72f.css",
+      "static/chunks/app/layout-d6befe39c4d65c4b.js"
+    ],
+    "/api/coach/route": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/app/api/coach/route-67fafdc1456d1352.js"
+    ],
+    "/api/health/route": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/app/api/health/route-f11b944820c960ba.js"
+    ],
+    "/api/practice-scenarios/route": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/app/api/practice-scenarios/route-eaf184758a06ae14.js"
+    ],
+    "/api/practice/complete/route": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/app/api/practice/complete/route-67e8f22cb23bb162.js"
+    ],
+    "/api/quiz/route": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/app/api/quiz/route-50c3957359c1a6bf.js"
+    ],
+    "/api/quiz/score/route": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/app/api/quiz/score/route-bd56a0ac016170fc.js"
+    ],
+    "/api/scam-check/route": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/app/api/scam-check/route-69207ce96598fb70.js"
+    ],
+    "/api/settings/route": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/app/api/settings/route-922d3d97cbe93a15.js"
+    ],
+    "/api/topics/route": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/app/api/topics/route-6969335be9aa14b1.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/40-06df2603938e22ea.js",
+      "static/chunks/173-492b47024ee11b0a.js",
+      "static/chunks/app/page-c76ec5c1c3f7752d.js"
+    ],
+    "/app/layout": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/40-06df2603938e22ea.js",
+      "static/chunks/173-492b47024ee11b0a.js",
+      "static/chunks/app/app/layout-ef9f69a948a09018.js"
+    ],
+    "/app/about/page": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/173-492b47024ee11b0a.js",
+      "static/chunks/app/app/about/page-d7fee61e059d05bb.js"
+    ],
+    "/app/coach/page": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/40-06df2603938e22ea.js",
+      "static/chunks/938-071938ef4c9e69b9.js",
+      "static/chunks/app/app/coach/page-3c795c98787f0c8c.js"
+    ],
+    "/app/page": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/40-06df2603938e22ea.js",
+      "static/chunks/173-492b47024ee11b0a.js",
+      "static/chunks/app/app/page-b37b0fd397c26839.js"
+    ],
+    "/app/practice/page": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/40-06df2603938e22ea.js",
+      "static/chunks/938-071938ef4c9e69b9.js",
+      "static/chunks/app/app/practice/page-468b75db8eb30602.js"
+    ],
+    "/app/scam-check/page": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/40-06df2603938e22ea.js",
+      "static/chunks/938-071938ef4c9e69b9.js",
+      "static/chunks/app/app/scam-check/page-f5df03742b2767ef.js"
+    ],
+    "/app/quiz/page": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/40-06df2603938e22ea.js",
+      "static/chunks/938-071938ef4c9e69b9.js",
+      "static/chunks/app/app/quiz/page-cca207a25710ca45.js"
+    ],
+    "/app/settings/page": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/40-06df2603938e22ea.js",
+      "static/chunks/app/app/settings/page-fdfed08c733fc204.js"
+    ],
+    "/app/staff/page": [
+      "static/chunks/webpack-8fc39b2d2d9b0b9d.js",
+      "static/chunks/4bd1b696-98e9308c101e0794.js",
+      "static/chunks/517-765a08d4d3e7690a.js",
+      "static/chunks/main-app-2900febe556bb9d8.js",
+      "static/chunks/40-06df2603938e22ea.js",
+      "static/chunks/app/app/staff/page-9d5ac07c25451441.js"
+    ]
+  }
+}

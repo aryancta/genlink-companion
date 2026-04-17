@@ -1,0 +1,21 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/coach/route": "app/api/coach/route.js",
+  "/api/health/route": "app/api/health/route.js",
+  "/api/practice-scenarios/route": "app/api/practice-scenarios/route.js",
+  "/api/practice/complete/route": "app/api/practice/complete/route.js",
+  "/api/quiz/route": "app/api/quiz/route.js",
+  "/api/quiz/score/route": "app/api/quiz/score/route.js",
+  "/api/scam-check/route": "app/api/scam-check/route.js",
+  "/api/settings/route": "app/api/settings/route.js",
+  "/api/topics/route": "app/api/topics/route.js",
+  "/page": "app/page.js",
+  "/app/about/page": "app/app/about/page.js",
+  "/app/coach/page": "app/app/coach/page.js",
+  "/app/page": "app/app/page.js",
+  "/app/practice/page": "app/app/practice/page.js",
+  "/app/scam-check/page": "app/app/scam-check/page.js",
+  "/app/quiz/page": "app/app/quiz/page.js",
+  "/app/settings/page": "app/app/settings/page.js",
+  "/app/staff/page": "app/app/staff/page.js"
+}
